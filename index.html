@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/style.css">
+</head>
+<body>
+    <header>
+        <h1>Meu Furacão</h1>
+        <span id="burguer" class="material-icons" onclick="clickMenu()">menu</span>
+        <menu id="itens">
+            <ul>
+                <li><a href="https://www.athletico.com.br/noticia/" target="_blank">Notícias</a></li>
+                <li><a href="https://www.athletico.com.br/jogos/?" target="_blank">Jogos</a></li>
+                <li><a href="https://ingressos.athletico.com.br/#!/home" target="_blank">Ingressos</a></li>
+                <li><a href="https://socio.athletico.com.br/" target="_blank">Sócios</a></li>
+                <li><a href="https://loja.athletico.com.br/" target="_blank">Loja</a></li>
+            </ul>
+        </menu>
+    </header>
+    <main>
+        <article>
+            <h2>Ex-narrador da Globo assume cargo na direção do Athletico</h2>
+            <p>Ex-narrador do grupo Globo, Linhares Júnior assumiu nesta terça-feira (3) como novo diretor de comunicação do Athletico. A novidade foi confirmada pelo próprio clube, em comunicado à imprensa pela assessoria de imprensa. Essa é a segunda vez que o cargo existe no ornanograma do clube desde 2010 — antes dele, apenas Diogo Kotscho exerceu a função no Furacão, por seis meses em 2023.</p>
+
+            <p>Linhares ganhou fama nacional por ter atuado como locutor dos canais da Globo por 13 anos. Ele foi demitido em outubro de 2021, mas entrou com uma ação contra a empresa por assédio moral. Segundo o processo, um chefe do departamento de esportes teria chamado ele de “narrador ultrapassado”. A defesa do então locutor solicitou uma indenização R$ 4,6 milhões, valor que abrangeu também o controle da jornada de trabalho e multa por desrespeito ao intervalo de interjornada. <br>
+                 <em>Contudo, os advogados de Linhares e a Globo conseguiram chegar a um acordo, que foi homologado e fez com que o processo fosse arquivado. A emissora desembolsou R$ 1,1 milhão ao ex-funcionário, que voltou a residir em Curitiba.</em></p>
+
+                 <h3>Com mais de 40 anos de carreira, Linhares Júnior comandou surgimento de equipe em afiliada do Paraná</h3>
+
+            <p>Com mais de 40 anos de carreira, Ogamar Linhares Júnior nasceu em Engenheiro Beltrão, na região norte do Estado, em 1962. Ele chegou a cursar arquitetura, mas migrou para a área de esportes e colecionou histórias com personagens importantes no esporte, como Galvão Bueno e Ayrton Senna. Além de narrador, ele também trabalhou como colunista da Gazeta do Povo, passou pela rádio CBN e atuou também como assessor de imprensa do piloto Maurício Gugelmin.</p>
+            <p>Depois da saída da Globo, Linhares chegou a ter um acerto para narrar o Paulistão na Record. No entanto, em cima da hora, mudaram de ideia e voltaram atrás. Com o retorno para Curitiba, o narrador assumiu a responsabilidade de liderar um novo projeto esportivo no Estado.</p>
+            <p>Linhares foi escolhido pelo empresário Leonardo Petrelli para chefiar o início de uma equipe de Esportes do Grupo RIC, afiliado da Record e atual detendor dos direitos de transmissão do Campeonato Paranaense. Além do cargo de chefia, em janeiro de 2023, ele voltou a atuar nas locuções pela rádio Jovem Pan, que integra o conglomerado de comunicação.</p>
+            <p>A saída da RIC foi confirmada em dezembro de 2025, após divergências de valores e do início do contrato de trabalho. Com o novo cargo no Athletico, Linhares Júnior oficialmente se aposenta da carreira de narrador esportivo.</p>
+        </article>
+    </main>
+    <script>
+        function clickMenu() {
+            if (itens.style.display == 'block') {
+                itens.style.display = 'none'
+            } else {
+                itens.style.display = 'block'
+            }
+        }
+    </script>
+</body>
+<footer>
+    <a href="https://github.com/cwbrendon" target="_blank">Visite nosso site</a>
+</footer>
+</html>
